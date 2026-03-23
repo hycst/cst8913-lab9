@@ -178,6 +178,10 @@ ShopPro International can successfully migrate to Azure with:
 Applying optimization strategies ensures **scalability, performance, and cost efficiency**.
 
 ---
+## 📸 Azure Pricing Calculator Screenshots
+
+![Estimate](./lab9-estimate-1.png)
+https://github.com/hycst/cst8913-lab9/blob/main/lab9-estimate-1.png
 
 ##  11. Architecture  
 
